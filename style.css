@@ -1,0 +1,135 @@
+body{
+    margin: 0;
+    background-color: white;
+    padding: none;
+    background-color: rgb(159, 148, 170);
+    font-family: sans-serif;
+}
+
+.leftBox{
+    width: 300px;
+    height: 530px;
+    background-color: rgb(67, 59, 114);
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 70px;
+}
+
+.contents{
+    background-color: white;
+    width: 600px;
+    height: 530px;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    justify-content: center;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+button{
+    width: 100px;
+    cursor: pointer;
+}
+.headline{
+    margin-left: 40px;
+    font-weight: bold;
+    font-size: 40px;
+    margin-bottom: 5px;
+    margin-top: 16px;
+}
+
+.emailandpassp{
+    margin-left: 50px;
+    font-size: 16px;
+    margin-top: 28px;
+}
+
+input{
+    width: 450px;
+    margin: auto;
+    margin-top: 0px;
+    margin-bottom: 10px;
+    height: 30px;
+    padding: 4px;
+    font-size: 14px;
+    padding-left: 15px;
+
+}
+
+.forgotalignment{
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    margin: auto;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+.finalloginbtns{
+    margin-left: 70px;
+    margin-top: 30px;
+}
+.loginBtn{
+    background-color: rgb(67, 59, 114);
+    border: none;
+    color: white;
+    height: 30px;
+    border-radius: 3px;
+    font-size: 13px;
+}
+.SignupLink{
+    text-decoration: none;
+    margin-left: 7px;
+}
+
+.orlogins{
+    margin-top: 20px;
+    /* align-items: center; */
+    text-align: center;
+}
+.fbBtn{
+    height: 23px;
+    background-color: rgb(55, 55, 136);
+    color: white;
+    border: none;
+    margin-right: 4px;
+}
+.githubBtn{
+    height: 23px;
+    background-color: black;
+    color: white;
+    border: none;
+    margin-left: 4px;
+}
+
+.loginBtn:hover{
+    background-color: rgb(52, 46, 87);
+    
+}
+.SignupLink:hover{
+    color: rgb(30, 26, 56);
+    text-decoration: underline;
+}
+.forgetpasscls:hover{
+    color: rgb(30, 26, 56);
+}
+.fbBtn:hover{
+    background-color: rgb(68, 68, 119);
+}
+.githubBtn:hover{
+    background-color: rgb(39, 39, 39);
+}
+.loginBtn:active{
+    background-color: rgb(83, 78, 110);
+}
+.fbBtn:active{
+    background-color: rgb(45, 45, 83);
+}
+.githubBtn:active{
+    background-color: rgb(22, 22, 22);
+}
